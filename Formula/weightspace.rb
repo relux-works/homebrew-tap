@@ -2,28 +2,28 @@
 class Weightspace < Formula
   desc "Weightspace Index CLI and interactive TUI (weightspace / wsp)"
   homepage "https://weightspaceindex.com"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/relux-works/weightspace-index/releases/download/v0.2.0/weightspace-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ded56a8a5693049f3ba0303cb0fb47442da87cf8f53d7b00c815669e22bdb525"
+      url "https://github.com/relux-works/weightspace-index/releases/download/v0.3.0/weightspace-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e6cba6d3e080aee45d2c7a7048400fe23d0f95d7434c9d2ef77796f3f95a408b"
     end
     on_intel do
-      url "https://github.com/relux-works/weightspace-index/releases/download/v0.2.0/weightspace-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8471cdf8652dfdde71059a512ca3d41ea24fbef5937884ec73b08eb61fe60c0a"
+      url "https://github.com/relux-works/weightspace-index/releases/download/v0.3.0/weightspace-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "fd86c024c0a45e3ac8d6f0de7b0c38bc5754203b3dcbcc14a30268b7a9862b46"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/relux-works/weightspace-index/releases/download/v0.2.0/weightspace-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7223464771d726ee8ede68f2a55e783ef1453218fbf8581b78d2adc74f8683a5"
+      url "https://github.com/relux-works/weightspace-index/releases/download/v0.3.0/weightspace-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "aab37f445f78148c9983b5edda1a17be2f5fee03918fa6620f979d354026dcd8"
     end
     on_intel do
-      url "https://github.com/relux-works/weightspace-index/releases/download/v0.2.0/weightspace-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "41b43218977d031b90c729b38152b5908a4681c7b64daf736a41069903e750b9"
+      url "https://github.com/relux-works/weightspace-index/releases/download/v0.3.0/weightspace-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "14add5d075ed318884af7dc8e484e52bd2145f398b79856812719f4a9253c4e4"
     end
   end
 
